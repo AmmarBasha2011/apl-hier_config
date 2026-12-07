@@ -1,0 +1,20 @@
+{
+  "name": "hier_config",
+  "package": "hier-config",
+  "version": "1.0.0",
+  "title": "مكتبة hier_config — مكتبة hier_config للغة APL للغة APL",
+  "description": "مكتبة hier_config للغة APL. كلمات عربية للغة APL تلف حزمة hier_config.",
+  "entry": "hier_config_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hier-config"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hier_config"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hier_config"
+}
