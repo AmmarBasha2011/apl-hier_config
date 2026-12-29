@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة hier_config للغة APL
 
 مكتبة hier_config للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hier_config`.
